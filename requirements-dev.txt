@@ -1,0 +1,9 @@
+# Extra tools for development only (not needed to run or build the app).
+-r requirements.txt
+
+# Used by tools/make_icon.py and tools/make_platform_logos.py to regenerate
+# the app icon and platform badge logos.
+Pillow>=10.0.0
+
+# Packaging (build the standalone .exe). Installed automatically by build.bat.
+pyinstaller>=6.0.0

@@ -1,0 +1,30 @@
+# Python / virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# Claude Code local files
+.claude
+
+# Build output
+build/
+dist/
+installer_output/
+*.spec.bak
+
+# Bundled third-party binaries — NOT redistributed in the repo.
+# Users fetch these before building (see assets/README.txt).
+assets/ffmpeg.exe
+assets/deno.exe
+
+# Throwaway preview renders
+assets/window_preview.png
+
+# Stray screenshots / scratch images dropped in the project root
+/*.png
+
+# OneDrive name-clash artifacts
+*# Name clash *
+
+# Private notes — internal monetization/legal analysis, not for the public repo
+docs/FEASIBILITY.md
